@@ -44,7 +44,7 @@
     "builtin-modules": "^3.3.0",
     "daisyui": "^3.9.4",
     "electron": "^27.3.11",
-    "esbuild": "0.21.4",
+    "esbuild": "0.25.0",
     "esbuild-plugin-alias": "^0.2.1",
     "esbuild-plugin-wasm": "^1.1.0",
     "eslint": "^8.57.0",
